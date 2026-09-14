@@ -31,7 +31,7 @@
     <properties>
         <!--suppress UnresolvedMavenProperty -->
         <ezyplatform.home>${env.EZYPLATFORM_HOME}</ezyplatform.home>
-    <ecommerce.version>1.4.1</ecommerce.version>
+    <ecommerce.version>1.4.2</ecommerce.version>
         <ezyaccount.version>0.1.9</ezyaccount.version>
         <ezyarticle.version>1.3.9</ezyarticle.version>
         <ezychat.version>0.2.1</ezychat.version>
