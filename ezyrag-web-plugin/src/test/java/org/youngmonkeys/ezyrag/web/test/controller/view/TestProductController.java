@@ -22,17 +22,20 @@ import org.youngmonkeys.ecommerce.web.controller.view.WebProductController;
 import org.youngmonkeys.ecommerce.web.manager.WebEcommercePageFragmentManager;
 import org.youngmonkeys.ecommerce.web.service.WebProductCurrencyService;
 import org.youngmonkeys.ezyplatform.web.controller.service.WebLanguageControllerService;
+import org.youngmonkeys.ezyplatform.web.event.WebEventHandlerManager;
 
 @Controller
 public class TestProductController extends WebProductController {
 
     public TestProductController(
+        WebEventHandlerManager eventHandlerManager,
         WebEcommercePageFragmentManager pageFragmentManager,
         WebProductCurrencyService currencyService,
         WebLanguageControllerService languageControllerService,
         WebProductControllerService productControllerService
     ) {
         super(
+            eventHandlerManager,
             pageFragmentManager,
             currencyService,
             languageControllerService,

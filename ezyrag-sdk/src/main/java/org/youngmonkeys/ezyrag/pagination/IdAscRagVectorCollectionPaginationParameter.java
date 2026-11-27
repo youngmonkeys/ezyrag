@@ -57,7 +57,7 @@ public class IdAscRagVectorCollectionPaginationParameter
     @Override
     public String sortOrder() {
         return RagVectorCollectionPaginationSortOrder
-            .ID_DESC
+            .ID_ASC
             .toString();
     }
 }
